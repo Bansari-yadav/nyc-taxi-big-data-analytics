@@ -1,0 +1,7 @@
+config/.env
+venv/
+data/raw/*
+data/processed/*
+jars/*.jar
+__pycache__/
+*.pyc
